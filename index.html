@@ -36,6 +36,95 @@
       <button class="key op" data-action="equals" id="btn-equals">=</button>
     </div>
   </main>
+  <!-- Hidden settings overlay (opened by long-pressing C) -->
+  <div id="settings" hidden>
+
+    <!-- PIN screen -->
+    <section id="pin-screen">
+      <h2 id="pin-title">Enter PIN</h2>
+      <div id="pin-dots">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <div class="pin-pad">
+        <button class="pin-key" data-digit="1">1</button>
+        <button class="pin-key" data-digit="2">2</button>
+        <button class="pin-key" data-digit="3">3</button>
+        <button class="pin-key" data-digit="4">4</button>
+        <button class="pin-key" data-digit="5">5</button>
+        <button class="pin-key" data-digit="6">6</button>
+        <button class="pin-key" data-digit="7">7</button>
+        <button class="pin-key" data-digit="8">8</button>
+        <button class="pin-key" data-digit="9">9</button>
+        <span></span>
+        <button class="pin-key" data-digit="0">0</button>
+        <button class="pin-key" data-digit="back">⌫</button>
+      </div>
+      <button id="pin-cancel" class="link-btn">Cancel</button>
+    </section>
+
+    <!-- Settings cards (shown after the PIN is accepted) -->
+    <section id="settings-body" hidden>
+      <h2 class="page-title">Preferences</h2>
+
+      <div class="card">
+        <h3>Trusted contact</h3>
+        <input id="contact-name" type="text" placeholder="Name" autocomplete="off">
+        <div class="row">
+          <select id="country-code">
+            <option value="91" selected>+91</option>
+            <option value="1">+1</option>
+            <option value="44">+44</option>
+            <option value="61">+61</option>
+            <option value="971">+971</option>
+          </select>
+          <input id="contact-number" type="tel" inputmode="numeric" placeholder="Phone number" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Message</h3>
+        <textarea id="message" rows="4"></textarea>
+      </div>
+
+      <div class="card">
+        <h3>Send via</h3>
+        <div class="segmented">
+          <button id="channel-whatsapp" class="seg active">WhatsApp</button>
+          <button id="channel-sms" class="seg">SMS</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Location</h3>
+        <div class="row between">
+          <button id="btn-location" class="pill">Allow location now</button>
+          <span id="location-status" class="badge">Not granted</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="row between">
+          <div>
+            <h3>Test mode</h3>
+            <p class="hint">Rehearse the gesture. Nothing is sent.</p>
+          </div>
+          <label class="switch">
+            <input id="test-mode" type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>How it works</h3>
+        <p class="hint">Tap the = button 5 times within 3 seconds. Your location and message are prepared for your contact. Long-press C to open this screen.</p>
+      </div>
+
+      <button id="btn-back" class="pill wide">Back to calculator</button>
+    </section>
+  </div>
+
+  <div id="toast" hidden></div>
   <script src="settings.js"></script>
   <script src="alert.js"></script>
   <script src="calculator.js"></script>
