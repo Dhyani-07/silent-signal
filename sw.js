@@ -1,5 +1,5 @@
 // ---------- SERVICE WORKER: makes the app work offline ----------
-const CACHE = "calc-v1";
+const CACHE = "calc-v2";
 const FILES = [
   "./", "./index.html", "./style.css",
   "./calculator.js", "./settings.js", "./alert.js", "./trigger.js",
@@ -8,7 +8,11 @@ const FILES = [
 
 // 1. Install: download every app file into the cache
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));
+  e.waitUntil(
+    caches.open(CACHE).then(c =>
+      c.addAll(FILES.map(f => new Request(f, { cache: "reload" })))
+    )
+  );
   self.skipWaiting();
 });
 
