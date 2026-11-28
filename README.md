@@ -1,6 +1,6 @@
 # Calc: Silent Emergency Signal
 
-A calculator that doubles as a silent emergency alert. Built for **CODEVERSE 2.0** (VIT Bhopal).
+A calculator that doubles as a silent emergency alert.
 
 **Live prototype:** https://dhyani-07.github.io/silent-signal/
 
@@ -14,17 +14,18 @@ People in domestic danger or unsafe situations often cannot call for help aloud,
 
 Calc is a fully working phone calculator. Behind it is a hidden alert:
 
-1. **Tap `=` five times within three seconds.**
-2. The app silently gets the phone's location.
-3. It prepares a pre-written message with a Google Maps link and a timestamp.
-4. It opens WhatsApp or SMS with the message ready for the trusted contact.
+1. **Tap any single button five times within three seconds.**
+2. Note: 55555 typed quickly could trigger it by accident.
+3. The app silently gets the phone's location.
+4. It prepares a pre-written message with a Google Maps link and a timestamp.
+5. It opens WhatsApp or SMS with the message ready for the trusted contact.
 
 Nothing visible changes on screen when the trigger fires, apart from a short vibration on Android.
 
 ## Features
 
 - Working calculator (add, subtract, multiply, divide, percent, sign, decimals, repeated equals, no floating-point errors)
-- Hidden trigger: 5 taps on `=` within 3 seconds
+- Hidden trigger: 5 taps on any button within 3 seconds
 - Location capture with a safe fallback: if location is unavailable, the message is still sent with "Location unavailable"
 - WhatsApp or SMS channel, with SMS link formats handled for Android and iOS
 - Hidden settings screen, opened by long-pressing `C` for 2 seconds
