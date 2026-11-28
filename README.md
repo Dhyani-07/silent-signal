@@ -3,6 +3,7 @@
 A calculator that doubles as a silent emergency alert. Built for **CODEVERSE 2.0** (VIT Bhopal).
 
 **Live prototype:** https://dhyani-07.github.io/silent-signal/
+
 **Team:** NBCC
 
 ## The problem
